@@ -1,0 +1,1268 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marianne | My Personal Website</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVIGATION BAR -->
+<header>
+    <nav class="navbar">
+        <h2 class="logo">Marianne<span> ♡</span></h2>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#hobbies">Hobbies</a></li>
+            <li><a href="#memories">Memories</a></li>
+            <li><a href="#achievements">Achievements</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#dreams">Dreams</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+<!-- 1. HOME / WELCOME SECTION -->
+<section id="home" class="home">
+
+    <div class="home-content">
+        <p class="welcome">WELCOME TO MY PERSONAL WEBSITE ♡</p>
+
+        <h1>Hello, I'm <span>Marianne!</span></h1>
+
+        <h3>A student, a dreamer, and a work in progress.</h3>
+
+        <p>
+            Welcome to my little corner of the internet!
+            This website is a collection of my story, interests,
+            achievements, unforgettable memories, and dreams.
+            Get to know more about me and the things that make
+            my journey special.
+        </p>
+
+        <a href="#about" class="btn">Get to Know Me</a>
+    </div>
+
+    <div class="home-image">
+        <img src="images/photo3.jpg" alt="My Profile Picture">
+    </div>
+
+</section>
+
+
+<!-- 2. ABOUT ME SECTION -->
+<section id="about" class="section about">
+
+    <h2 class="section-title">About <span>Me</span> ♡</h2>
+
+    <div class="about-container">
+
+        <div class="about-image">
+            <img src="images/about.jpg" alt="About Me">
+        </div>
+
+        <div class="about-content">
+            <h3>Get to Know Me!</h3>
+
+            <p>
+                Hi Everyone! I am Marianne. I am First Year student in Dalubhasaan ng Lungsod ng Lucena. 
+                This is my first ever website and i cant believe Im doing this right now. 
+                And for me I believe that every experience
+                teaches us something valuable.
+            </p>
+
+            <p>
+                I am person who values family, friendship,
+                kindness, and personal growth. I enjoy spending
+                time with the people I love, exploring my interests,
+                and learning new things.
+            </p>
+
+            <p>
+                I may not have everything figured out yet, but
+                I am doing my best to work toward the future
+                I want to have.
+            </p>
+
+            <div class="about-info">
+                <p><strong>Name:</strong> Marianne</p>
+                <p><strong>Occupation:</strong> Student</p>
+                <p><strong>Hometown:</strong> Quezon, Philippines</p>
+                <p><strong>Personality:</strong> Simple, thoughtful, and determined</p>
+                <p><strong>Values:</strong> Family, respect, and perseverance</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- 3. HOBBIES AND INTERESTS -->
+
+<section id="hobbies" class="section hobbies">
+
+    <h2 class="section-title">
+        My Hobbies & <span>Interests</span> ♡
+    </h2>
+
+    <p class="section-description">
+        These are some of the things I enjoy doing during my free time.
+    </p>
+
+    <div class="card-container">
+
+        <div class="card">
+            <img src="images/Photo4.png" alt="Listening to Music">
+            <h3>Listening to Music</h3>
+            <p>This is my favorite song when everytime i listen to this song i feel better.</p>
+        </div>
+
+        <div class="card">
+            <img src="images/photo5.jpg" alt="Watching Movies">
+            <h3>Watching Movies</h3>
+            <p>This is my favorite movie this make me realize that no relationship is perfect.</p>
+        </div>
+
+    </div>
+</section>
+
+
+
+<!-- 4. UNFORGETTABLE MEMORIES -->
+<section id="memories" class="section memories">
+
+    <h2 class="section-title">My Unforgettable <span>Memories</span> ♡</h2>
+
+    <p class="section-description">
+        Some moments may pass, but the memories will always remain.
+    </p>
+
+    <div class="memory-container">
+
+        <div class="memory-card">
+            <img src="images/photo9.jpg" alt="Family Gathering">
+            <div class="memory-content">
+                <h3>First ever swimming after pandemic</h3>
+                <p>
+                    This our First swimming after the pandemic. This is in Nasugbu, Batangas.
+                    We Celebrate the second birthday of my cousin.
+                    We travel almost 5hrs Lucena to Nasugbu and we exprience the very long travel that we only see is forest
+
+                </p>
+            </div>
+        </div>
+
+        <div> class="memory-card">
+            <img src="images/photo11.jpg" alt="Family Gathering">
+            <div class="memory-content">
+                <h3>First ever swimming after pandemic</h3>
+                <p>
+                    This is my Family, This picture took because i need to send to 
+                    my sponsors.
+                </p>
+            <div>
+        </div>
+       
+        <div class="memory-card">
+            <img src="images/photo7.jpg" alt="School Memories">
+            <div class="memory-content">
+                <h3>School Experiences</h3>
+                <p>
+                    My school journey has given me many lessons,
+                    challenges, friendships, and experiences that
+                    helped me become more confident.
+                </p>
+            </div>
+        </div>
+
+        <div class="memory-card">
+            <img src="images/photo8.jpg" alt="Friends/Family">
+            <div class="memory-content">
+                <h3>Moments with Friends</h3>
+                <p>
+                    This is My Cousin were buying some fastfood this is also late. 
+                    This moment we need to withdraw at the bank to have some cash.
+                    This was also laughter memories and also the nervous because the atm was in their in withdrwal we forget to get the atm
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- 5. MY ACHIEVEMENTS -->
+<section id="achievements" class="section achievements">
+
+    <h2 class="section-title">My <span>Achievements</span> ♡</h2>
+
+    <p class="section-description">
+        Every achievement, big or small, is worth celebrating.
+    </p>
+
+    <div class="card-container">
+
+        <div class="achievement-card">
+            <div class="icon">🎓</div>
+            <img src="images/photo6.jpg" alt="my recognition grade 11">
+            <h3>Academic Journey</h3>
+            <p>
+                This is my recognition in grade 11 both my parents came to see me giving the medal
+            </p>
+        </div>
+
+        <div class="achievement-card">
+            <div class="icon">🎓</div>
+            <img src="images/photo1.jpg" alt="my recognition grade 12">
+            <h3>Academic Journey</h3>
+            <p>
+                This is my Graduation in Grade 12 
+                This Picture remind me that malayo na but still malayo pa.
+                this was also my motivation in this college that i know i can through with this college
+            </p>
+        </div>
+
+        <div class="achievement-card">
+            <div class="icon">🌷</div>
+            <h3>Personal Growth</h3>
+            <p>
+                Becoming more responsible, independent,
+                patient, and confident in facing challenges and give to me in my peacelife.
+            </p>
+        </div>
+
+        <div class="achievement-card">
+            <div class="icon">⭐</div>
+            <h3>Overcoming Challenges</h3>
+            <p>
+                Learning to keep going even when things become
+                difficult and believing in my own abilities.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- 6. MY SKILLS AND TALENTS -->
+<section id="skills" class="section skills">
+
+    <h2 class="section-title">My Skills & <span>Talents</span> ♡</h2>
+
+    <p class="section-description">
+        Skills that I have developed and continue to improve.
+    </p>
+
+    <div class="skills-container">
+
+        <div class="skill">
+            <div class="skill-info">
+                <h3>HTML & CSS</h3>
+                <span>50%</span>
+            </div>
+            <div class="progress">
+                <div class="progress-bar" style="width:70%"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <div class="skill-info">
+                <h3>Basic Programming</h3>
+                <span>50%</span>
+            </div>
+            <div class="progress">
+                <div class="progress-bar" style="width:60%"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <div class="skill-info">
+                <h3>Communication</h3>
+                <span>60%</span>
+            </div>
+            <div class="progress">
+                <div class="progress-bar" style="width:75%"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <div class="skill-info">
+                <h3>Creativity</h3>
+                <span>60%</span>
+            </div>
+            <div class="progress">
+                <div class="progress-bar" style="width:80%"></div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <div class="skill-info">
+                <h3>Teamwork</h3>
+                <span>65%</span>
+            </div>
+            <div class="progress">
+                <div class="progress-bar" style="width:85%"></div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- 7. MY DREAMS AND FUTURE GOALS -->
+<section id="dreams" class="section dreams">
+
+    <h2 class="section-title">My Dreams & <span>Future Goals</span> ♡</h2>
+
+    <p class="section-description">
+        I believe that every dream begins with a small step.
+    </p>
+
+    <div class="dream-container">
+
+        <div class="dream-card">
+            <div class="icon">📚</div>
+            <h3>Short-Term Goals</h3>
+            <p>
+                Finish my studies, improve my academic performance,
+                learn new skills, and become more confident
+                in everything I do.
+            </p>
+        </div>
+
+        <div class="dream-card">
+            <div class="icon">💻</div>
+            <h3>Dream Career</h3>
+            <p>
+                Build a successful career in a field that I enjoy,
+                continue learning, and become financially independent.
+            </p>
+        </div>
+
+        <div class="dream-card">
+            <div class="icon">🏡</div>
+            <h3>Long-Term Goals</h3>
+            <p>
+                Have a stable life and having peace life, support my family, travel
+                to beautiful places, and achieve the things
+                I have always dreamed of.
+            </p>
+        </div>
+
+        <div class="dream-card">
+            <div class="icon">✨</div>
+            <h3>My Five-Year Plan</h3>
+            <p>
+                In my Five years I hope my studies was already finish. And I hope in five yaers 
+                i have my peace because i believe that if i have peace this have things much happier.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="dream-message">
+        <h3>A Reminder to Myself</h3>
+        <p>
+            Actually Right now I realized something,
+            even you have so much money but if you are alone 
+            you wont ever be happy like yeah you need to make yourself to be happy
+            but still a different feeling when you're with someone.
+        </p>
+    </div>
+
+</section>
+
+
+<!-- 8. PHOTO GALLERY -->
+<section id="gallery" class="section gallery">
+
+    <h2 class="section-title">My Photo <span>Gallery</span> ♡</h2>
+
+    <p class="section-description">
+        A collection of pictures that capture my favorite moments.
+    </p>
+
+    <div class="gallery-container">
+
+        <div class="gallery-item">
+            <img src="images/photo15.jpg" alt="My Photo">
+            <p>This is me, I dont know what I will say about my self but 
+                I wont accept that this is as far as I go so I will do everything.
+            </p>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/photo10.jpg" alt="Family Photo">
+            <p>My Special Photo for me for now because even we dont enough money they still find way 
+                to my birthday make special
+            </p>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/photo14.jpg" alt="School Photo">
+            <p>recognition for semester in grade 12 I was expecting that i was become with High
+                but end of school year I was.
+            </p>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/photo12.jpg" alt="Friends Photo">
+            <p>My Senior High Im not a friendly person but this picture reminds me that I have them in my life, My sisters.</p>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/photo13.jpg" alt="Travel Photo">
+            <p>Travel Photo this is my first ever introduce my someone to my Family</p>
+        </div>
+
+        <div class="gallery-item">
+            <img src="images/photo16.jpg" alt="Special Moment">
+            <p>Moments worth to remember because this our first ever examination in university.
+                This special moment was memorable for me.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+
+
+<p>
+    📧 Email:
+    <a href="mailto:yourname@email.com">
+        portusmarianne213@gmail.com
+    </a>
+</p>
+
+<p>
+    📘 Facebook:
+    <a href="https://web.facebook.com/mayan.portus"
+       target="_blank"
+       rel="noopener noreferrer">
+        Visit my Facebook
+    </a>
+</p>
+
+<p>
+    📷 Instagram:
+    <a href="https://www.instagram.com/belleendaaa?knvt=YnR2c281M2psZmZw"
+       target="_blank"
+       rel="noopener noreferrer">
+        Visit my Instagram
+    </a>
+</p>
+
+
+</body>
+</html>
+
+
+
+
+/* =================================
+   1. GENERAL SETTINGS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --pink: #e89aaf;
+    --dark-pink: #c96d8a;
+    --light-pink: #fff0f4;
+    --white: #ffffff;
+    --text: #59434b;
+    --muted: #806b72;
+    --shadow: 0 5px 20px rgba(201,109,138,0.12);
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: #fff9fb;
+    color: var(--text);
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+section {
+    scroll-margin-top: 90px;
+}
+
+
+/* =================================
+   2. NAVIGATION
+================================= */
+
+header {
+    background: var(--white);
+    padding: 15px 7%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+}
+
+.navbar {
+    max-width: 1300px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    color: var(--dark-pink);
+    font-size: 25px;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: var(--pink);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 18px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text);
+    font-size: 12px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--dark-pink);
+}
+
+
+/* =================================
+   3. HOME SECTION
+================================= */
+
+.home {
+    min-height: 85vh;
+    padding: 80px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 50px;
+    background: linear-gradient(120deg, #fff0f4, #fff9fb);
+}
+
+.home-content {
+    flex: 1 1 400px;
+    max-width: 600px;
+}
+
+.welcome {
+    color: var(--dark-pink);
+    letter-spacing: 2px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.home h1 {
+    font-size: clamp(32px, 5vw, 48px);
+    margin: 15px 0;
+    line-height: 1.3;
+}
+
+.home h1 span,
+.section-title span {
+    color: var(--dark-pink);
+}
+
+.home h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.home p {
+    margin-bottom: 25px;
+}
+
+.home-image {
+    flex: 0 1 330px;
+    margin: auto;
+}
+
+.home-image img {
+    width: 330px;
+    height: 400px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 180px 180px 25px 25px;
+    border: 7px solid white;
+    box-shadow: 0 8px 25px rgba(201,109,138,0.2);
+}
+
+
+/* =================================
+   4. BUTTON
+================================= */
+
+.btn {
+    display: inline-block;
+    background: var(--pink);
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 30px;
+    text-decoration: none;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background: var(--dark-pink);
+    transform: translateY(-3px);
+}
+
+
+/* =================================
+   5. GENERAL SECTIONS
+================================= */
+
+.section {
+    width: 100%;
+    max-width: 1400px;
+    margin: auto;
+    padding: 80px 10%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 15px;
+    color: var(--text);
+}
+
+.section-description {
+    text-align: center;
+    color: #927780;
+    max-width: 750px;
+    margin: 0 auto 40px;
+    font-size: 14px;
+}
+
+
+/* =================================
+   6. ABOUT SECTION
+================================= */
+
+.about-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 45px;
+}
+
+.about-image {
+    flex: 0 1 320px;
+}
+
+.about-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+}
+
+.about-content {
+    flex: 1 1 400px;
+}
+
+.about-content h3 {
+    color: var(--dark-pink);
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.about-content p {
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.about-info {
+    background: var(--light-pink);
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+.about-info p {
+    margin-bottom: 8px;
+}
+
+
+/* =================================
+   7. HOBBIES SECTION
+================================= */
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 18px;
+    box-shadow: var(--shadow);
+    transition: 0.3s ease;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+}
+
+.card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 12px;
+}
+
+.card h3 {
+    color: var(--dark-pink);
+    margin: 15px 0 8px;
+    font-size: 18px;
+}
+
+.card p {
+    font-size: 14px;
+    color: var(--muted);
+}
+
+
+/* =================================
+   8. MEMORIES SECTION
+================================= */
+
+.memory-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    align-items: stretch;
+}
+
+.memory-card {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: 0.3s ease;
+    min-width: 0;
+}
+
+.memory-card:hover {
+    transform: translateY(-7px);
+}
+
+.memory-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.memory-content {
+    padding: 20px;
+}
+
+.memory-content h3 {
+    color: var(--dark-pink);
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.memory-content p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+
+/* =================================
+   9. ACHIEVEMENTS SECTION
+================================= */
+
+.achievements .card-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    max-width: 950px;
+    margin: auto;
+    align-items: stretch;
+}
+
+.achievement-card {
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: var(--shadow);
+    transition: 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 0;
+}
+
+.achievement-card:hover {
+    transform: translateY(-7px);
+}
+
+.achievement-card .icon {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.achievement-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    background: var(--light-pink);
+    border-radius: 15px;
+    margin-bottom: 12px;
+}
+
+.achievement-card h3 {
+    color: var(--dark-pink);
+    margin: 10px 0;
+    font-size: 19px;
+}
+
+.achievement-card p {
+    font-size: 14px;
+    color: var(--muted);
+}
+
+
+/* =================================
+   10. SKILLS SECTION
+================================= */
+
+.skills-container {
+    max-width: 750px;
+    margin: auto;
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+}
+
+.skill {
+    margin-bottom: 25px;
+}
+
+.skill:last-child {
+    margin-bottom: 0;
+}
+
+.skill-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 8px;
+}
+
+.skill-info h3 {
+    font-size: 15px;
+}
+
+.skill-info span {
+    color: var(--dark-pink);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.progress {
+    height: 12px;
+    background: #f8e1e9;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    background: linear-gradient(90deg, #e89aaf, #c96d8a);
+    border-radius: 20px;
+}
+
+
+/* =================================
+   11. DREAMS SECTION
+================================= */
+
+.dream-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.dream-card {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: var(--shadow);
+    transition: 0.3s ease;
+}
+
+.dream-card:hover {
+    transform: translateY(-7px);
+}
+
+.dream-card .icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.dream-card h3 {
+    color: var(--dark-pink);
+    margin: 15px 0 8px;
+}
+
+.dream-card p {
+    font-size: 14px;
+    color: var(--muted);
+}
+
+.dream-message {
+    background: var(--light-pink);
+    padding: 30px;
+    margin-top: 35px;
+    border-radius: 18px;
+    text-align: center;
+}
+
+.dream-message h3 {
+    color: var(--dark-pink);
+    margin-bottom: 10px;
+}
+
+
+/* =================================
+   12. GALLERY SECTION
+================================= */
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.gallery-item {
+    background: white;
+    padding: 12px;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+    transition: 0.3s ease;
+    overflow: hidden;
+}
+
+.gallery-item:hover {
+    transform: translateY(-5px);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 10px;
+}
+
+.gallery-item p {
+    text-align: center;
+    padding: 10px 5px 3px;
+    font-size: 13px;
+    color: var(--muted);
+}
+
+
+/* =================================
+   13. CONTACT SECTION
+================================= */
+
+
+/* SOCIAL MEDIA LINKS */
+.contact-info a {
+    color: var(--dark-pink);
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s ease;
+    overflow-wrap: anywhere;
+}
+
+.contact-info a:hover {
+    color: var(--pink);
+    text-decoration: underline;
+}
+
+
+
+/* =================================
+   14. FOOTER
+================================= */
+
+footer {
+    background: var(--text);
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+footer h3 {
+    color: #f4b5c8;
+    margin-bottom: 10px;
+}
+
+footer p {
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+footer a {
+    color: #f4b5c8;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 12px;
+    transition: 0.3s;
+}
+
+footer a:hover {
+    color: white;
+}
+
+
+/* =================================
+   15. TABLET RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 900px) {
+
+    header {
+        padding: 15px 5%;
+    }
+
+    .navbar {
+        justify-content: center;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .home {
+        flex-direction: column-reverse;
+        justify-content: center;
+        text-align: center;
+        padding: 65px 7%;
+    }
+
+    .home-content {
+        max-width: 700px;
+    }
+
+    .home-image img {
+        width: 280px;
+        height: 330px;
+    }
+
+    .about-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-image {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .about-content {
+        width: 100%;
+    }
+
+    .gallery-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+
+/* =================================
+   16. MOBILE RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 12px 5%;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .nav-links {
+        gap: 8px 12px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .section {
+        padding: 55px 6%;
+    }
+
+    .section-title {
+        font-size: 25px;
+    }
+
+    .section-description {
+        font-size: 13px;
+        margin-bottom: 30px;
+    }
+
+    .home {
+        min-height: auto;
+        padding: 55px 6%;
+        gap: 30px;
+    }
+
+    .home h1 {
+        font-size: 34px;
+    }
+
+    .home h3 {
+        font-size: 17px;
+    }
+
+    .home p {
+        font-size: 14px;
+    }
+
+    .home-image img {
+        width: 230px;
+        height: 280px;
+    }
+
+    .card-container,
+    .memory-container,
+    .achievements .card-container,
+    .dream-container,
+    .gallery-container,
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .card img {
+        height: 220px;
+    }
+
+    .memory-card img {
+        height: 220px;
+    }
+
+    .achievement-card img {
+        height: 230px;
+    }
+
+    .gallery-item img {
+        height: 240px;
+    }
+
+    .about-image img {
+        height: 300px;
+    }
+
+    .skills-container {
+        padding: 22px;
+    }
+
+    .contact-container {
+        padding: 22px;
+        gap: 25px;
+    }
+
+    .dream-message {
+        padding: 22px;
+    }
+}
+
+
+/* =================================
+   17. SMALL MOBILE SCREENS
+================================= */
+
+@media (max-width: 380px) {
+
+    .nav-links {
+        gap: 7px;
+    }
+
+    .nav-links a {
+        font-size: 10px;
+    }
+
+    .home h1 {
+        font-size: 29px;
+    }
+
+    .section-title {
+        font-size: 23px;
+    }
+
+    .home-image img {
+        width: 200px;
+        height: 250px;
+    }
+
+    .skills-container,
+    .contact-container {
+        padding: 18px;
+    }
+}
